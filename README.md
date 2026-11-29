@@ -4,19 +4,18 @@
 
 This project analyzes **877,919 reported traffic crashes** in Chicago from 2018 through 2025. It combines crash and injury records with traffic volumes, ride-hail trips, transit boardings and bike-share trips to estimate **risk per mile driven**. It then identifies the community areas, times of week, intersections and street corridors that transportation safety planners should look at first.
 
+**[▶ Explore the interactive maps](https://08armon.github.io/chicago-traffic-crash-analysis/)** · [Analysis notebook](notebooks/02_analysis.ipynb) · [Data collection and cleaning notebook](notebooks/01_data_collection_and_cleaning.ipynb)
+
+**Tools:** Python, pandas, GeoPandas, Plotly, Matplotlib, seaborn, Socrata and ArcGIS REST APIs
+
 ## Executive briefing
 
 A 13-slide summary of the findings and recommendations for a non-technical audience.
 
-[![Executive briefing cover slide](images/executive_cover.png)](presentation/Chicago_Traffic_Crash_Analysis_Executive_Briefing.pdf)
+[![Executive briefing cover slide](images/executive_briefing_cover.png)](presentation/Chicago_Traffic_Crash_Analysis_Executive_Briefing.pdf)
 
 - [View the slides (PDF)](presentation/Chicago_Traffic_Crash_Analysis_Executive_Briefing.pdf)
-- [Download the PowerPoint with speaker notes (.pptx)](presentation/Chicago_Traffic_Crash_Analysis_Executive_Briefing.pptx)
-
-
-**[▶ Explore the interactive maps](https://08armon.github.io/chicago-traffic-crash-analysis/)** · [Analysis notebook](notebooks/02_analysis.ipynb) · [Data collection and cleaning notebook](notebooks/01_data_collection_and_cleaning.ipynb)
-
-**Tools:** Python, pandas, GeoPandas, Plotly, Matplotlib, seaborn, Socrata and ArcGIS REST APIs
+- [Download the PowerPoint file (.pptx)](presentation/Chicago_Traffic_Crash_Analysis_Executive_Briefing.pptx)
 
 ---
 
@@ -102,7 +101,10 @@ chicago-traffic-crash-analysis/
 ├── notebooks/
 │   ├── 01_data_collection_and_cleaning.ipynb   ← downloads, cleaning, exposure model
 │   └── 02_analysis.ipynb                       ← executive summary, analysis, findings, recommendations
-├── images/                      ← charts used in this README (written by notebook 2)
+├── presentation/
+│   ├── Chicago_Traffic_Crash_Analysis_Executive_Briefing.pptx   ← executive briefing slides
+│   └── Chicago_Traffic_Crash_Analysis_Executive_Briefing.pdf    ← viewable copy of the slides
+├── images/                      ← charts used in this README (written by notebook 2) and the briefing cover
 ├── docs/                        ← GitHub Pages website
 │   ├── index.html               ← map gallery
 │   └── maps/                    ← interactive maps (written by notebook 2)
